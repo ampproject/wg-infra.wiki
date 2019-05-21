@@ -24,7 +24,8 @@
     </details>
 
 * **Automatic code styling with [Prettier](https://prettier.io/)**
-* **Updated to `gulp` v4**
+* **Upgraded `gulp` to v4**
+* **Upgraded Closure compiler to v20190301**
 
 # Testing Improvements
 * **Travis build matrix (separate build and test stages)**
@@ -49,7 +50,12 @@
 * **More Travis VMs**
 * **Owners Checks**
 
-
 # Releases
-* **New release candidate (RC) build (a.k.a. next week's production build)**
+* **Release candidate (RC) build (a.k.a. next week's production build)**
+    <details>
+      <summary>Screenshot</summary>
+      <img src="https://user-images.githubusercontent.com/26553114/58126196-6641f480-7be0-11e9-98e0-9a709eeb8080.png" width="600" hspace="30"/>
+    </details>
+
+* **Automated releases**
 
