@@ -46,7 +46,7 @@
       <img src="https://user-images.githubusercontent.com/26553114/58124367-119c7a80-7bdc-11e9-84a4-1bff0006a6b4.png" width="600" hspace="30"/>
     </details>
 
-* **Tests on beta Chrome and Firefox (warning mode)**
+* **Tests on minified code**
 * **Tests on beta Chrome and Firefox (warning mode)**
 * **Tests on IE 11**
 * **More Travis VMs**
