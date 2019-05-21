@@ -59,3 +59,5 @@
 
 * **Automated releases**
 
+# WG Membership
+We do not have any official WG members yet. If you are interested in membership please contact @rsimha.
