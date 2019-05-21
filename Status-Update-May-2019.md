@@ -25,7 +25,7 @@
 
 * **Automatic code styling with [Prettier](https://prettier.io/)**
 * **Upgraded `gulp` to v4**
-* **Upgraded Closure compiler to v20190301**
+* **Upgraded Closure compiler from `v20171112` to `v20190301`**
 
 # Testing Improvements
 * **Travis build matrix (separate build and test stages)**
