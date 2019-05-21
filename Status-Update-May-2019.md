@@ -47,8 +47,7 @@
     </details>
 
 * **Tests on minified code**
-* **Tests on beta Chrome and Firefox (warning mode)**
-* **Tests on IE 11**
+* **Tests on beta Chrome / Firefox (warning mode) and IE 11**
 * **More Travis VMs**
 * **Owners Checks**
 
