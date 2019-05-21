@@ -27,9 +27,9 @@
     </details>
 
 * **Selenium-based [end-to-end tests](https://github.com/ampproject/amphtml/blob/master/build-system/tasks/e2e/README.md)**
-* **Tests on beta Chrome / Firefox (warning mode) and IE 11**
-* **Tests run against against minified code**
-* **More Travis VMs**
+* **Beta Chrome / Firefox (warning mode) and IE 11**
+* **Tests are run against the minified runtime**
+* **More Travis VMs, faster pull request builds**
 * **Owners Checks**
 
 # Releases
