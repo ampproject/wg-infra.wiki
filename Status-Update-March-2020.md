@@ -1,5 +1,6 @@
 ### Developer Tooling
 * Automated publication of GitHub releases and [tagging](https://github.com/ampproject/amp-github-apps/issues/348) of PRs.
+* Bot to automatically invite contributors to the org
 * Lazy builds for minified code
 * Ability to build just the core runtime (`gulp [build|dist] --core_runtime_only`)
 * Module / no-module support for compilation toolchain
